@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IronCore Fitness - Admin Dashboard</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div class="loading-screen">
+    <div class="loader-ring"></div>
+    <div class="loader-text">IRONCORE FITNESS</div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">
+      <div class="nav-brand-icon">💪</div>
+      <span>IronCore Fitness</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="admin.html" class="active">Dashboard</a></li>
+      <li><a href="#">Members</a></li>
+      <li><a href="#">Trainers</a></li>
+      <li><a href="#">Payments</a></li>
+      <li><a href="#">Reports</a></li>
+    </ul>
+    <div class="nav-auth">
+      <a href="login.html" class="btn btn-primary">Logout</a>
+    </div>
+  </nav>
+
+  <!-- Admin Dashboard -->
+  <div style="margin-left: 250px; padding: 100px 2rem 2rem;">
+    <h1 style="font-size: 2.5rem; margin-bottom: 0.5rem;">Admin Dashboard</h1>
+    <p style="color: var(--text-muted);">Manage your gym efficiently</p>
+    
+    <div class="dashboard-grid">
+      <div class="stat-card reveal">
+        <div class="stat-value" data-target="1250">0</div>
+        <div class="stat-label">Total Members</div>
+      </div>
+      <div class="stat-card reveal">
+        <div class="stat-value" data-target="48">0</div>
+        <div class="stat-label">Trainers</div>
+      </div>
+      <div class="stat-card reveal">
+        <div class="stat-value" data-target="892">0</div>
+        <div class="stat-label">Monthly Revenue (₹K)</div>
+      </div>
+      <div class="stat-card reveal">
+        <div class="stat-value" data-target="15">0</div>
+        <div class="stat-label">Pending Payments</div>
+      </div>
+    </div>
+    
+    <div class="dashboard-grid" style="margin-top: 2rem;">
+      <div class="card reveal">
+        <div class="card-header">
+          <h3 class="card-title">Recent Members</h3>
+        </div>
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Plan</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>John Doe</td>
+              <td>Premium</td>
+              <td><span style="color: var(--success);">Active</span></td>
+            </tr>
+            <tr>
+              <td>Jane Smith</td>
+              <td>Elite</td>
+              <td><span style="color: var(--success);">Active</span></td>
+            </tr>
+            <tr>
+              <td>Mike Brown</td>
+              <td>Standard</td>
+              <td><span style="color: var(--warning);">Pending</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      
+      <div class="card reveal">
+        <div class="card-header">
+          <h3 class="card-title">Revenue Overview</h3>
+        </div>
+        <div style="padding: 1rem 0;">
+          <div style="margin-bottom: 1.5rem;">
+            <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+              <span style="color: var(--text-muted);">January</span>
+              <span style="color: var(--secondary);">₹8,92,000</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill" style="width: 85%;"></div>
+            </div>
+          </div>
+          <div style="margin-bottom: 1.5rem;">
+            <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+              <span style="color: var(--text-muted);">December</span>
+              <span style="color: var(--secondary);">₹7,50,000</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill" style="width: 72%;"></div>
+            </div>
+          </div>
+          <div>
+            <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+              <span style="color: var(--text-muted);">November</span>
+              <span style="color: var(--secondary);">₹6,80,000</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill" style="width: 65%;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

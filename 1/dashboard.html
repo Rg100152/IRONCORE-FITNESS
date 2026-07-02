@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IronCore Fitness - Dashboard</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div class="loading-screen">
+    <div class="loader-ring"></div>
+    <div class="loader-text">IRONCORE FITNESS</div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">
+      <div class="nav-brand-icon">💪</div>
+      <span>IronCore Fitness</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="dashboard.html" class="active">Dashboard</a></li>
+      <li><a href="membership.html">Membership</a></li>
+      <li><a href="training.html">Training</a></li>
+      <li><a href="records.html">Records</a></li>
+    </ul>
+    <div class="nav-auth">
+      <a href="id-card.html" class="btn btn-outline">My ID Card</a>
+      <a href="login.html" class="btn btn-primary">Logout</a>
+    </div>
+  </nav>
+
+  <!-- Dashboard -->
+  <div style="margin-left: 250px; padding: 100px 2rem 2rem;">
+    <h1 style="font-size: 2.5rem; margin-bottom: 0.5rem;">Dashboard</h1>
+    <p style="color: var(--text-muted);">Welcome back, Member!</p>
+    
+    <div class="dashboard-grid">
+      <div class="stat-card reveal">
+        <div style="font-size: 2rem; margin-bottom: 0.5rem;">💳</div>
+        <div class="stat-value">Premium</div>
+        <div class="stat-label">Current Plan</div>
+      </div>
+      <div class="stat-card reveal">
+        <div style="font-size: 2rem; margin-bottom: 0.5rem;">📅</div>
+        <div class="stat-value">15</div>
+        <div class="stat-label">Days Remaining</div>
+      </div>
+      <div class="stat-card reveal">
+        <div style="font-size: 2rem; margin-bottom: 0.5rem;">💪</div>
+        <div class="stat-value">24</div>
+        <div class="stat-label">Workouts Done</div>
+      </div>
+      <div class="stat-card reveal">
+        <div style="font-size: 2rem; margin-bottom: 0.5rem;">🔥</div>
+        <div class="stat-value">85%</div>
+        <div class="stat-label">Goal Progress</div>
+      </div>
+    </div>
+    
+    <div class="dashboard-grid" style="margin-top: 2rem;">
+      <div class="card reveal">
+        <div class="card-header">
+          <h3 class="card-title">Today's Workout</h3>
+        </div>
+        <div style="padding: 1rem 0;">
+          <div style="display: flex; justify-content: space-between; margin-bottom: 1rem;">
+            <span style="color: var(--text-muted);">Chest & Triceps</span>
+            <span style="color: var(--primary);">6:00 AM</span>
+          </div>
+          <div style="display: flex; justify-content: space-between; margin-bottom: 1rem;">
+            <span style="color: var(--text-muted);">Trainer</span>
+            <span style="color: var(--secondary);">John Smith</span>
+          </div>
+          <div style="display: flex; justify-content: space-between;">
+            <span style="color: var(--text-muted);">Duration</span>
+            <span style="color: var(--text);">60 mins</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="card reveal">
+        <div class="card-header">
+          <h3 class="card-title">Recent Payments</h3>
+        </div>
+        <div style="padding: 1rem 0;">
+          <div style="display: flex; justify-content: space-between; margin-bottom: 1rem; padding-bottom: 1rem; border-bottom: 1px solid var(--glass-border);">
+            <div>
+              <p style="color: var(--text);">Monthly Fee</p>
+              <p style="color: var(--text-muted); font-size: 0.875rem;">Jan 2025</p>
+            </div>
+            <span style="color: var(--success);">₹3,588</span>
+          </div>
+          <div style="display: flex; justify-content: space-between; padding-bottom: 1rem; border-bottom: 1px solid var(--glass-border);">
+            <div>
+              <p style="color: var(--text);">Monthly Fee</p>
+              <p style="color: var(--text-muted); font-size: 0.875rem;">Dec 2024</p>
+            </div>
+            <span style="color: var(--success);">₹3,588</span>
+          </div>
+          <div style="display: flex; justify-content: space-between;">
+            <div>
+              <p style="color: var(--text);">Monthly Fee</p>
+              <p style="color: var(--text-muted); font-size: 0.875rem;">Nov 2024</p>
+            </div>
+            <span style="color: var(--success);">₹3,588</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

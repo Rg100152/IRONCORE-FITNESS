@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IronCore Fitness - Membership Plans</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div class="loading-screen">
+    <div class="loader-ring"></div>
+    <div class="loader-text">IRONCORE FITNESS</div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">
+      <div class="nav-brand-icon">💪</div>
+      <span>IronCore Fitness</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="membership.html" class="active">Membership</a></li>
+      <li><a href="training.html">Training</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+    <div class="nav-auth">
+      <a href="login.html" class="btn btn-outline">Login</a>
+      <a href="register.html" class="btn btn-primary">Join Now</a>
+    </div>
+  </nav>
+
+  <!-- Membership Section -->
+  <section style="padding: 120px 2rem 4rem; max-width: 1200px; margin: 0 auto;">
+    <div class="text-center" style="margin-bottom: 3rem;">
+      <h1 style="font-size: 3rem; margin-bottom: 1rem;">
+        Choose Your <span class="text-primary">Plan</span>
+      </h1>
+      <p style="color: var(--text-muted); font-size: 1.1rem;">Select the perfect membership for your fitness goals</p>
+    </div>
+    
+    <div class="dashboard-grid">
+      <!-- Basic Plan -->
+      <div class="membership-card reveal" data-plan="basic" onclick="selectPlan('basic')">
+        <div style="font-size: 3rem; margin-bottom: 1rem;">🥉</div>
+        <h3 class="card-title" style="font-size: 1.5rem;">Basic</h3>
+        <div style="margin: 1rem 0;">
+          <span style="font-size: 2.5rem; font-weight: 700; color: var(--text);">₹999</span>
+          <span style="color: var(--text-muted);">/month</span>
+        </div>
+        <ul style="list-style: none; text-align: left; margin: 1.5rem 0; color: var(--text-muted);">
+          <li style="margin-bottom: 0.5rem;">✓ Access to gym floor</li>
+          <li style="margin-bottom: 0.5rem;">✓ Basic equipment</li>
+          <li style="margin-bottom: 0.5rem;">✓ Locker facility</li>
+          <li style="margin-bottom: 0.5rem;">✗ Personal trainer</li>
+        </ul>
+        <button class="btn btn-outline btn-block" onclick="selectPlan('basic')">Select Plan</button>
+      </div>
+      
+      <!-- Standard Plan -->
+      <div class="membership-card reveal" data-plan="standard" onclick="selectPlan('standard')">
+        <div style="font-size: 3rem; margin-bottom: 1rem;">🥈</div>
+        <h3 class="card-title" style="font-size: 1.5rem;">Standard</h3>
+        <div style="margin: 1rem 0;">
+          <span style="font-size: 2.5rem; font-weight: 700; color: var(--text);">₹1,999</span>
+          <span style="color: var(--text-muted);">/month</span>
+        </div>
+        <ul style="list-style: none; text-align: left; margin: 1.5rem 0; color: var(--text-muted);">
+          <li style="margin-bottom: 0.5rem;">✓ All Basic features</li>
+          <li style="margin-bottom: 0.5rem;">✓ Group classes</li>
+          <li style="margin-bottom: 0.5rem;">✓ Sauna access</li>
+          <li style="margin-bottom: 0.5rem;">✗ Personal trainer</li>
+        </ul>
+        <button class="btn btn-primary btn-block" onclick="selectPlan('standard')">Select Plan</button>
+      </div>
+      
+      <!-- Premium Plan -->
+      <div class="membership-card featured reveal" data-plan="premium" onclick="selectPlan('premium')">
+        <div class="membership-badge">POPULAR</div>
+        <div style="font-size: 3rem; margin-bottom: 1rem;">🥇</div>
+        <h3 class="card-title" style="font-size: 1.5rem;">Premium</h3>
+        <div style="margin: 1rem 0;">
+          <span style="font-size: 2.5rem; font-weight: 700; color: var(--text);">₹2,999</span>
+          <span style="color: var(--text-muted);">/month</span>
+        </div>
+        <ul style="list-style: none; text-align: left; margin: 1.5rem 0; color: var(--text-muted);">
+          <li style="margin-bottom: 0.5rem;">✓ All Standard features</li>
+          <li style="margin-bottom: 0.5rem;">✓ Personal trainer (4x/week)</li>
+          <li style="margin-bottom: 0.5rem;">✓ Nutrition plan</li>
+          <li style="margin-bottom: 0.5rem;">✓ Priority booking</li>
+        </ul>
+        <button class="btn btn-secondary btn-block" onclick="selectPlan('premium')">Select Plan</button>
+      </div>
+      
+      <!-- Elite Plan -->
+      <div class="membership-card reveal" data-plan="elite" onclick="selectPlan('elite')">
+        <div style="font-size: 3rem; margin-bottom: 1rem;">💎</div>
+        <h3 class="card-title" style="font-size: 1.5rem;">Elite</h3>
+        <div style="margin: 1rem 0;">
+          <span style="font-size: 2.5rem; font-weight: 700; color: var(--text);">₹4,999</span>
+          <span style="color: var(--text-muted);">/month</span>
+        </div>
+        <ul style="list-style: none; text-align: left; margin: 1.5rem 0; color: var(--text-muted);">
+          <li style="margin-bottom: 0.5rem;">✓ All Premium features</li>
+          <li style="margin-bottom: 0.5rem;">✓ Unlimited trainer sessions</li>
+          <li style="margin-bottom: 0.5rem;">✓ Custom meal plans</li>
+          <li style="margin-bottom: 0.5rem;">✓ VIP lounge access</li>
+        </ul>
+        <button class="btn btn-outline btn-block" onclick="selectPlan('elite')">Select Plan</button>
+      </div>
+    </div>
+    
+    <!-- Pricing Summary -->
+    <div class="card reveal" style="max-width: 600px; margin: 3rem auto 0;">
+      <div class="card-header">
+        <h3 class="card-title">Price Summary</h3>
+      </div>
+      <div style="padding: 1rem 0;">
+        <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+          <span style="color: var(--text-muted);">Base Price</span>
+          <span id="planPrice" style="color: var(--text);">₹0</span>
+        </div>
+        <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+          <span style="color: var(--text-muted);">GST (18%)</span>
+          <span id="planTax" style="color: var(--text);">₹0</span>
+        </div>
+        <div style="display: flex; justify-content: space-between; padding-top: 1rem; border-top: 1px solid var(--glass-border); margin-top: 1rem;">
+          <span style="font-weight: 700; color: var(--text);">Total</span>
+          <span id="planTotal" style="font-weight: 700; color: var(--secondary);">₹0</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p style="color: var(--text-muted);">© 2025 IronCore Fitness. All rights reserved.</p>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/membership.js"></script>
+  <script>
+    function selectPlan(plan) {
+      window.location.href = `admission.html?plan=${plan}`;
+    }
+  </script>
+</body>
+</html>

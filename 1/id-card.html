@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IronCore Fitness - Gym ID Card</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div class="loading-screen">
+    <div class="loader-ring"></div>
+    <div class="loader-text">IRONCORE FITNESS</div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">
+      <div class="nav-brand-icon">💪</div>
+      <span>IronCore Fitness</span>
+    </a>
+  </nav>
+
+  <!-- ID Card Section -->
+  <section style="min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 2rem;">
+    <div class="text-center" style="margin-bottom: 2rem;">
+      <h1 style="font-size: 2.5rem; margin-bottom: 0.5rem;">Your Gym ID Card</h1>
+      <p style="color: var(--text-muted);">Show this card at the gym entrance for quick access</p>
+    </div>
+    
+    <div id="generatedIDCard" style="margin-bottom: 2rem;"></div>
+    
+    <div style="display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center;">
+      <button class="btn btn-primary" onclick="printIDCard()">🖨️ Print ID</button>
+      <button class="btn btn-secondary" onclick="downloadIDCard()">⬇️ Download PDF</button>
+    </div>
+  </section>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/id-card.js"></script>
+  <script>
+    // Auto-generate ID card with sample data
+    document.addEventListener('DOMContentLoaded', () => {
+      const memberData = {
+        name: 'John Doe',
+        memberId: 'MEM2024001',
+        plan: 'Premium',
+        joinDate: 'Jan 15, 2024',
+        expiryDate: 'Jan 15, 2025',
+        emergency: '+91 9876543210',
+        photo: 'https://via.placeholder.com/80x100?text=Photo'
+      };
+      generateIDCard(memberData);
+    });
+  </script>
+</body>
+</html>

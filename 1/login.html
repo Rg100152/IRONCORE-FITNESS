@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IronCore Fitness - Login</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div class="loading-screen">
+    <div class="loader-ring"></div>
+    <div class="loader-text">IRONCORE FITNESS</div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">
+      <div class="nav-brand-icon">💪</div>
+      <span>IronCore Fitness</span>
+    </a>
+  </nav>
+
+  <!-- Login Section -->
+  <section style="min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 2rem;">
+    <div class="card" style="max-width: 450px; width: 100%;">
+      <div class="card-header text-center">
+        <h2 class="card-title" style="font-size: 2rem;">Welcome Back</h2>
+        <p style="color: var(--text-muted);">Login to your IronCore account</p>
+      </div>
+      
+      <form id="loginForm">
+        <div class="form-group">
+          <label class="form-label">Login Type</label>
+          <select class="form-control" id="loginType">
+            <option value="member">Member</option>
+            <option value="trainer">Trainer</option>
+            <option value="admin">Admin</option>
+          </select>
+        </div>
+        
+        <div class="form-group">
+          <label class="form-label">Email</label>
+          <input type="email" class="form-control" placeholder="Enter your email" required>
+        </div>
+        
+        <div class="form-group">
+          <label class="form-label">Password</label>
+          <input type="password" class="form-control" placeholder="Enter your password" required>
+        </div>
+        
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
+          <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+            <input type="checkbox" style="accent-color: var(--primary);">
+            <span style="color: var(--text-muted); font-size: 0.875rem;">Remember Me</span>
+          </label>
+          <a href="#" style="color: var(--primary); text-decoration: none; font-size: 0.875rem;">Forgot Password?</a>
+        </div>
+        
+        <button type="submit" class="btn btn-primary btn-block">Login</button>
+        
+        <p class="text-center mt-2" style="color: var(--text-muted);">
+          Don't have an account? <a href="register.html" style="color: var(--primary); text-decoration: none;">Register</a>
+        </p>
+      </form>
+    </div>
+  </section>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

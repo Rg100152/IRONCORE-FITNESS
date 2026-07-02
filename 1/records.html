@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IronCore Fitness - Member Records</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div class="loading-screen">
+    <div class="loader-ring"></div>
+    <div class="loader-text">IRONCORE FITNESS</div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">
+      <div class="nav-brand-icon">💪</div>
+      <span>IronCore Fitness</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="membership.html">Membership</a></li>
+      <li><a href="records.html" class="active">Records</a></li>
+      <li><a href="id-card.html">ID Card</a></li>
+    </ul>
+  </nav>
+
+  <!-- Records Section -->
+  <section style="padding: 120px 2rem 4rem; max-width: 1200px; margin: 0 auto;">
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+      <div>
+        <h1 style="font-size: 2.5rem; margin-bottom: 0.5rem;">Member Records</h1>
+        <p style="color: var(--text-muted);">View your membership and payment history</p>
+      </div>
+      <div style="display: flex; gap: 1rem;">
+        <input type="text" class="form-control" placeholder="Search records..." style="width: 250px;">
+        <select class="form-control" style="width: 150px;">
+          <option>All Time</option>
+          <option>Last Month</option>
+          <option>Last Year</option>
+        </select>
+      </div>
+    </div>
+    
+    <div class="card reveal">
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Transaction ID</th>
+            <th>Type</th>
+            <th>Date</th>
+            <th>Amount</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>#TXN001</td>
+            <td>Monthly Fee</td>
+            <td>Jan 15, 2025</td>
+            <td>₹3,588</td>
+            <td><span style="color: var(--success);">✓ Paid</span></td>
+            <td><a href="#" class="btn btn-outline" style="padding: 0.25rem 0.75rem; font-size: 0.875rem;">Download</a></td>
+          </tr>
+          <tr>
+            <td>#TXN002</td>
+            <td>Monthly Fee</td>
+            <td>Dec 15, 2024</td>
+            <td>₹3,588</td>
+            <td><span style="color: var(--success);">✓ Paid</span></td>
+            <td><a href="#" class="btn btn-outline" style="padding: 0.25rem 0.75rem; font-size: 0.875rem;">Download</a></td>
+          </tr>
+          <tr>
+            <td>#TXN003</td>
+            <td>Monthly Fee</td>
+            <td>Nov 15, 2024</td>
+            <td>₹3,588</td>
+            <td><span style="color: var(--success);">✓ Paid</span></td>
+            <td><a href="#" class="btn btn-outline" style="padding: 0.25rem 0.75rem; font-size: 0.875rem;">Download</a></td>
+          </tr>
+          <tr>
+            <td>#TXN004</td>
+            <td>Personal Training</td>
+            <td>Nov 10, 2024</td>
+            <td>₹1,500</td>
+            <td><span style="color: var(--success);">✓ Paid</span></td>
+            <td><a href="#" class="btn btn-outline" style="padding: 0.25rem 0.75rem; font-size: 0.875rem;">Download</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    
+    <div class="dashboard-grid" style="margin-top: 2rem;">
+      <div class="card reveal">
+        <div class="card-header">
+          <h3 class="card-title">Member Details</h3>
+        </div>
+        <div style="padding: 1rem 0;">
+          <div style="display: flex; justify-content: space-between; margin-bottom: 1rem;">
+            <span style="color: var(--text-muted);">Member ID</span>
+            <span style="color: var(--text);">#MEM2024001</span>
+          </div>
+          <div style="display: flex; justify-content: space-between; margin-bottom: 1rem;">
+            <span style="color: var(--text-muted);">Name</span>
+            <span style="color: var(--text);">John Doe</span>
+          </div>
+          <div style="display: flex; justify-content: space-between; margin-bottom: 1rem;">
+            <span style="color: var(--text-muted);">Plan</span>
+            <span style="color: var(--secondary);">Premium</span>
+          </div>
+          <div style="display: flex; justify-content: space-between;">
+            <span style="color: var(--text-muted);">Join Date</span>
+            <span style="color: var(--text);">Jan 15, 2024</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="card reveal">
+        <div class="card-header">
+          <h3 class="card-title">Membership Stats</h3>
+        </div>
+        <div style="padding: 1rem 0;">
+          <div style="margin-bottom: 1.5rem;">
+            <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+              <span style="color: var(--text-muted);">Attendance</span>
+              <span style="color: var(--text);">85%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill" style="width: 85%;"></div>
+            </div>
+          </div>
+          <div style="margin-bottom: 1.5rem;">
+            <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+              <span style="color: var(--text-muted);">Goal Progress</span>
+              <span style="color: var(--text);">70%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill" style="width: 70%;"></div>
+            </div>
+          </div>
+          <div>
+            <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+              <span style="color: var(--text-muted);">Workouts Completed</span>
+              <span style="color: var(--text);">24/30</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill" style="width: 80%;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p style="color: var(--text-muted);">© 2025 IronCore Fitness. All rights reserved.</p>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

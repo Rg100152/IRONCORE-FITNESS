@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IronCore Fitness - Admission</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div class="loading-screen">
+    <div class="loader-ring"></div>
+    <div class="loader-text">IRONCORE FITNESS</div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">
+      <div class="nav-brand-icon">💪</div>
+      <span>IronCore Fitness</span>
+    </a>
+  </nav>
+
+  <!-- Admission Section -->
+  <section style="min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 2rem;">
+    <div class="card" style="max-width: 700px; width: 100%;">
+      <div class="card-header text-center">
+        <h2 class="card-title" style="font-size: 2rem;">Admission Form</h2>
+        <p style="color: var(--text-muted);">Complete your membership registration</p>
+      </div>
+      
+      <form id="admissionForm">
+        <h3 style="color: var(--secondary); margin: 1.5rem 0 1rem;">Personal Information</h3>
+        <div class="dashboard-grid" style="margin-top: 0;">
+          <div class="form-group">
+            <label class="form-label">Full Name</label>
+            <input type="text" class="form-control" placeholder="John Doe" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Date of Birth</label>
+            <input type="date" class="form-control" required>
+          </div>
+        </div>
+        
+        <div class="form-group">
+          <label class="form-label">Medical Declaration</label>
+          <textarea class="form-control" rows="3" placeholder="Any medical conditions we should know about?"></textarea>
+        </div>
+        
+        <h3 style="color: var(--secondary); margin: 1.5rem 0 1rem;">Membership & Training</h3>
+        <div class="form-group">
+          <label class="form-label">Selected Plan</label>
+          <select class="form-control" id="selectedPlan" required>
+            <option value="">Select a plan</option>
+            <option value="basic">Basic - ₹999/month</option>
+            <option value="standard">Standard - ₹1,999/month</option>
+            <option value="premium">Premium - ₹2,999/month</option>
+            <option value="elite">Elite - ₹4,999/month</option>
+          </select>
+        </div>
+        
+        <div class="form-group">
+          <label class="form-label">Training Program</label>
+          <select class="form-control" required>
+            <option value="">Select training program</option>
+            <option>Weight Training</option>
+            <option>Cardio</option>
+            <option>Powerlifting</option>
+            <option>HIIT</option>
+            <option>Yoga</option>
+            <option>Boxing Fitness</option>
+          </select>
+        </div>
+        
+        <div class="form-group">
+          <label class="form-label">Assigned Trainer</label>
+          <select class="form-control" required>
+            <option value="">Select trainer</option>
+            <option>John Smith</option>
+            <option>Sarah Johnson</option>
+            <option>Mike Brown</option>
+            <option>Emily Davis</option>
+          </select>
+        </div>
+        
+        <h3 style="color: var(--secondary); margin: 1.5rem 0 1rem;">Emergency Contact</h3>
+        <div class="form-group">
+          <label class="form-label">Emergency Contact Name</label>
+          <input type="text" class="form-control" placeholder="Emergency contact name" required>
+        </div>
+        
+        <div class="form-group">
+          <label class="form-label">Emergency Contact Phone</label>
+          <input type="tel" class="form-control" placeholder="+91 9876543210" required>
+        </div>
+        
+        <div class="form-group">
+          <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+            <input type="checkbox" required>
+            <span style="color: var(--text-muted);">I agree to the Terms & Conditions</span>
+          </label>
+        </div>
+        
+        <button type="submit" class="btn btn-primary btn-block">Submit Application</button>
+      </form>
+    </div>
+  </section>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

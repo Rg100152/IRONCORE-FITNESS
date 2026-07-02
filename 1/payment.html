@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IronCore Fitness - Payment</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div class="loading-screen">
+    <div class="loader-ring"></div>
+    <div class="loader-text">IRONCORE FITNESS</div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">
+      <div class="nav-brand-icon">💪</div>
+      <span>IronCore Fitness</span>
+    </a>
+  </nav>
+
+  <!-- Payment Section -->
+  <section style="min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 2rem;">
+    <div class="card" style="max-width: 600px; width: 100%;">
+      <div class="card-header text-center">
+        <h2 class="card-title" style="font-size: 2rem;">Payment</h2>
+        <p style="color: var(--text-muted);">Complete your payment securely</p>
+      </div>
+      
+      <div style="padding: 2rem 0; text-align: center; margin-bottom: 2rem; padding-bottom: 2rem; border-bottom: 1px solid var(--glass-border);">
+        <p style="color: var(--text-muted); margin-bottom: 0.5rem;">Total Amount</p>
+        <div style="font-size: 3rem; font-weight: 700; background: var(--gold-gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">
+          ₹3,588
+        </div>
+        <p style="color: var(--text-muted); font-size: 0.875rem;">Including 18% GST</p>
+      </div>
+      
+      <form id="paymentForm">
+        <h3 style="color: var(--secondary); margin-bottom: 1rem;">Payment Method</h3>
+        
+        <div class="dashboard-grid" style="margin-top: 0; margin-bottom: 1.5rem;">
+          <div class="payment-card" onclick="selectPayment(this, 'upi')">
+            <div style="font-size: 2.5rem; margin-bottom: 0.5rem;">📱</div>
+            <p style="font-weight: 600;">UPI</p>
+          </div>
+          <div class="payment-card" onclick="selectPayment(this, 'card')">
+            <div style="font-size: 2.5rem; margin-bottom: 0.5rem;">💳</div>
+            <p style="font-weight: 600;">Card</p>
+          </div>
+          <div class="payment-card" onclick="selectPayment(this, 'netbanking')">
+            <div style="font-size: 2.5rem; margin-bottom: 0.5rem;">🏦</div>
+            <p style="font-weight: 600;">Net Banking</p>
+          </div>
+        </div>
+        
+        <div id="cardDetails" style="display: none;">
+          <div class="form-group">
+            <label class="form-label">Card Number</label>
+            <input type="text" class="form-control" placeholder="1234 5678 9012 3456">
+          </div>
+          <div class="dashboard-grid" style="margin-top: 0;">
+            <div class="form-group">
+              <label class="form-label">Expiry Date</label>
+              <input type="text" class="form-control" placeholder="MM/YY">
+            </div>
+            <div class="form-group">
+              <label class="form-label">CVV</label>
+              <input type="text" class="form-control" placeholder="123">
+            </div>
+          </div>
+        </div>
+        
+        <button type="submit" class="btn btn-primary btn-block" style="margin-top: 1.5rem;">Pay Now</button>
+      </form>
+      
+      <div id="paymentSuccess" style="display: none; text-align: center; padding: 2rem 0;">
+        <div style="font-size: 4rem; margin-bottom: 1rem;">✅</div>
+        <h3 style="color: var(--success); margin-bottom: 1rem;">Payment Successful!</h3>
+        <p style="color: var(--text-muted); margin-bottom: 2rem;">Your membership has been activated.</p>
+        <a href="records.html" class="btn btn-primary">View Receipt</a>
+      </div>
+    </div>
+  </section>
+
+  <script src="assets/js/main.js"></script>
+  <script>
+    let selectedPayment = null;
+    
+    function selectPayment(element, method) {
+      selectedPayment = method;
+      document.querySelectorAll('.payment-card').forEach(card => card.classList.remove('active'));
+      element.classList.add('active');
+      
+      const cardDetails = document.getElementById('cardDetails');
+      if (method === 'card') {
+        cardDetails.style.display = 'block';
+      } else {
+        cardDetails.style.display = 'none';
+      }
+    }
+    
+    document.getElementById('paymentForm')?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      document.getElementById('paymentForm').style.display = 'none';
+      document.getElementById('paymentSuccess').style.display = 'block';
+      showToast('Payment successful!', 'success');
+    });
+  </script>
+</body>
+</html>
